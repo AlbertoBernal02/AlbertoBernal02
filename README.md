@@ -269,9 +269,11 @@ Scripts que recorren un navegador de principio a fin (fechas, formularios, pago,
 <!--START_SECTION:langstats-->
 
 ```txt
-Python                          💮💮💮💮💮💮💮💮💮💮💮💮💮💮💮💮🚀········   66.53 %
-PHP                             💮💮💮💮💮💮💮💮·················   32.97 %
-Other                           ·························   00.50 %
+Python                          💮💮💮💮💮💮💮💮💮💮💮🚀·············   46.10 %
+PHP                             💮💮💮💮💮💮💮💮💮💮💮··············   44.60 %
+PowerShell                      💮💮·······················   08.24 %
+Bash                            ·························   00.60 %
+Other                           ·························   00.46 %
 ```
 
 <!--END_SECTION:langstats-->
